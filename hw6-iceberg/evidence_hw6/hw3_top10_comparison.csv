@@ -1,0 +1,31 @@
+size,stack,hw3_count,hw6_count,in_hw3_top10,in_hw6_top10,match
+1,java,3736,3736,True,True,True
+1,spring framework,2090,2090,True,True,True
+1,postgresql,1747,1747,True,True,True
+1,sql,1155,1155,True,True,True
+1,git,1045,1045,True,True,True
+1,spring boot,1010,1010,True,True,True
+1,kafka,948,948,True,True,True
+1,docker,712,712,True,True,True
+1,hibernate orm,668,668,True,True,True
+1,kotlin,554,554,True,True,True
+2,java + spring framework,1965,1965,True,True,True
+2,java + postgresql,1625,1625,True,True,True
+2,postgresql + spring framework,1112,1112,True,True,True
+2,java + sql,1074,1074,True,True,True
+2,git + java,959,959,True,True,True
+2,java + spring boot,947,947,True,True,True
+2,java + kafka,884,884,True,True,True
+2,docker + java,641,641,True,True,True
+2,hibernate orm + java,637,637,True,True,True
+2,git + spring framework,635,635,True,True,True
+3,java + postgresql + spring framework,1053,1053,True,True,True
+3,git + java + spring framework,595,595,True,True,True
+3,java + spring framework + sql,532,532,True,True,True
+3,hibernate orm + java + spring framework,529,529,True,True,True
+3,git + java + postgresql,517,517,True,True,True
+3,java + kafka + postgresql,511,511,True,True,True
+3,java + kafka + spring framework,499,499,True,True,True
+3,java + postgresql + spring boot,483,483,True,True,True
+3,hibernate orm + java + postgresql,422,422,True,True,True
+3,git + java + sql,410,410,True,True,True

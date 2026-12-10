@@ -1,0 +1,8 @@
+.venv/
+jars/
+lakehouse/
+lakehouse_main/
+staging_hw6/
+.ipynb_checkpoints/
+__pycache__/
+*:Zone.Identifier
