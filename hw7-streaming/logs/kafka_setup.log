@@ -1,0 +1,8 @@
+NAME        IMAGE                         COMMAND                  SERVICE   CREATED              STATUS              PORTS
+hw7-kafka   confluentinc/cp-kafka:7.6.1   "/etc/confluent/dock…"   kafka     About a minute ago   Up About a minute   127.0.0.1:19092->19092/tcp
+answers
+vacancies
+Topic: answers	TopicId: s-evJn6aTMykX6M0lun_UQ	PartitionCount: 1	ReplicationFactor: 1	Configs: 
+	Topic: answers	Partition: 0	Leader: 1	Replicas: 1	Isr: 1
+Topic: vacancies	TopicId: zYIccoi6Tr61PwPK5MKexg	PartitionCount: 1	ReplicationFactor: 1	Configs: 
+	Topic: vacancies	Partition: 0	Leader: 1	Replicas: 1	Isr: 1

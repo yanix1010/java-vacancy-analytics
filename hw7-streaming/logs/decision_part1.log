@@ -1,0 +1,76 @@
+2026-12-14T19:46:36.287626+00:00 START pid=141464 group=hw7-decision delay=1.5
+2026-12-14T19:46:38.016759+00:00 PROCESSED id=107278582 grade=junior format=удалённо offset=0 committed=1 count=1 seconds=1.548 rate_per_min=34.70
+2026-12-14T19:46:39.535230+00:00 PROCESSED id=107158726 grade=lead format=удалённо offset=1 committed=2 count=2 seconds=1.518 rate_per_min=36.95
+2026-12-14T19:46:41.070814+00:00 PROCESSED id=107155256 grade=senior format=офис offset=2 committed=3 count=3 seconds=1.535 rate_per_min=37.63
+2026-12-14T19:46:42.591062+00:00 PROCESSED id=107149316 grade=senior format=удалённо offset=3 committed=4 count=4 seconds=1.520 rate_per_min=38.07
+2026-12-14T19:46:44.107436+00:00 PROCESSED id=107136034 grade=middle format=гибрид offset=4 committed=5 count=5 seconds=1.516 rate_per_min=38.36
+2026-12-14T19:46:45.620150+00:00 PROCESSED id=107135916 grade=lead format=гибрид offset=5 committed=6 count=6 seconds=1.512 rate_per_min=38.57
+2026-12-14T19:46:47.136545+00:00 PROCESSED id=107132521 grade=unknown format=удалённо offset=6 committed=7 count=7 seconds=1.516 rate_per_min=38.71
+2026-12-14T19:46:48.662370+00:00 PROCESSED id=107105731 grade=unknown format=удалённо offset=7 committed=8 count=8 seconds=1.525 rate_per_min=38.79
+2026-12-14T19:46:50.202666+00:00 PROCESSED id=107098048 grade=senior format=удалённо offset=8 committed=9 count=9 seconds=1.540 rate_per_min=38.81
+2026-12-14T19:46:51.734918+00:00 PROCESSED id=106941203 grade=unknown format=удалённо offset=9 committed=10 count=10 seconds=1.531 rate_per_min=38.84
+2026-12-14T19:46:53.263738+00:00 PROCESSED id=106819905 grade=unknown format=гибрид offset=10 committed=11 count=11 seconds=1.528 rate_per_min=38.88
+2026-12-14T19:46:54.784288+00:00 PROCESSED id=106817851 grade=senior format=гибрид offset=11 committed=12 count=12 seconds=1.520 rate_per_min=38.93
+2026-12-14T19:46:56.300167+00:00 PROCESSED id=106666895 grade=unknown format=удалённо offset=12 committed=13 count=13 seconds=1.515 rate_per_min=38.98
+2026-12-14T19:46:57.813338+00:00 PROCESSED id=106635125 grade=unknown format=удалённо offset=13 committed=14 count=14 seconds=1.513 rate_per_min=39.02
+2026-12-14T19:46:59.335814+00:00 PROCESSED id=106618550 grade=unknown format=офис offset=14 committed=15 count=15 seconds=1.522 rate_per_min=39.05
+2026-12-14T19:47:00.887264+00:00 PROCESSED id=106609844 grade=unknown format=не указано offset=15 committed=16 count=16 seconds=1.551 rate_per_min=39.02
+2026-12-14T19:47:05.124766+00:00 PROCESSED id=106578505 grade=senior format=удалённо offset=16 committed=17 count=17 seconds=1.517 rate_per_min=39.05
+2026-12-14T19:47:06.649672+00:00 PROCESSED id=106557880 grade=senior format=гибрид offset=17 committed=18 count=18 seconds=1.524 rate_per_min=39.07
+2026-12-14T19:47:08.190723+00:00 PROCESSED id=106552857 grade=senior format=гибрид offset=18 committed=19 count=19 seconds=1.540 rate_per_min=39.06
+2026-12-14T19:47:09.707541+00:00 PROCESSED id=106550786 grade=senior format=не указано offset=19 committed=20 count=20 seconds=1.516 rate_per_min=39.09
+2026-12-14T19:47:11.223056+00:00 PROCESSED id=106547267 grade=unknown format=удалённо offset=20 committed=21 count=21 seconds=1.515 rate_per_min=39.11
+2026-12-14T19:47:12.731820+00:00 PROCESSED id=106535646 grade=unknown format=удалённо offset=21 committed=22 count=22 seconds=1.508 rate_per_min=39.14
+2026-12-14T19:47:14.245160+00:00 PROCESSED id=106410764 grade=unknown format=гибрид offset=22 committed=23 count=23 seconds=1.513 rate_per_min=39.16
+2026-12-14T19:47:15.764575+00:00 PROCESSED id=106396548 grade=unknown format=не указано offset=23 committed=24 count=24 seconds=1.519 rate_per_min=39.18
+2026-12-14T19:47:17.271880+00:00 PROCESSED id=106387648 grade=unknown format=гибрид offset=24 committed=25 count=25 seconds=1.507 rate_per_min=39.20
+2026-12-14T19:47:18.780961+00:00 PROCESSED id=106126383 grade=unknown format=удалённо offset=25 committed=26 count=26 seconds=1.509 rate_per_min=39.22
+2026-12-14T19:47:20.293646+00:00 PROCESSED id=106125986 grade=unknown format=удалённо offset=26 committed=27 count=27 seconds=1.512 rate_per_min=39.24
+2026-12-14T19:47:21.818362+00:00 PROCESSED id=106121883 grade=junior format=удалённо offset=27 committed=28 count=28 seconds=1.524 rate_per_min=39.24
+2026-12-14T19:47:23.325030+00:00 PROCESSED id=106112199 grade=senior format=не указано offset=28 committed=29 count=29 seconds=1.506 rate_per_min=39.26
+2026-12-14T19:47:24.844876+00:00 PROCESSED id=106108113 grade=senior format=удалённо offset=29 committed=30 count=30 seconds=1.520 rate_per_min=39.27
+2026-12-14T19:47:26.358487+00:00 PROCESSED id=106104222 grade=middle format=удалённо offset=30 committed=31 count=31 seconds=1.513 rate_per_min=39.28
+2026-12-14T19:47:27.867731+00:00 PROCESSED id=106096408 grade=senior format=гибрид offset=31 committed=32 count=32 seconds=1.509 rate_per_min=39.30
+2026-12-14T19:47:29.378992+00:00 PROCESSED id=106090058 grade=middle format=гибрид offset=32 committed=33 count=33 seconds=1.511 rate_per_min=39.31
+2026-12-14T19:47:30.887768+00:00 PROCESSED id=105877979 grade=lead format=гибрид offset=33 committed=34 count=34 seconds=1.509 rate_per_min=39.32
+2026-12-14T19:47:32.396770+00:00 PROCESSED id=105841505 grade=lead format=гибрид offset=34 committed=35 count=35 seconds=1.509 rate_per_min=39.33
+2026-12-14T19:47:33.905683+00:00 PROCESSED id=105338864 grade=lead format=гибрид offset=35 committed=36 count=36 seconds=1.508 rate_per_min=39.35
+2026-12-14T19:47:38.143775+00:00 PROCESSED id=105269322 grade=senior format=гибрид offset=36 committed=37 count=37 seconds=1.511 rate_per_min=39.35
+2026-12-14T19:47:39.653889+00:00 PROCESSED id=104988043 grade=middle format=гибрид offset=37 committed=38 count=38 seconds=1.510 rate_per_min=39.36
+2026-12-14T19:47:41.160168+00:00 PROCESSED id=104956086 grade=unknown format=офис offset=38 committed=39 count=39 seconds=1.506 rate_per_min=39.38
+2026-12-14T19:47:42.674322+00:00 PROCESSED id=102924021 grade=senior format=удалённо offset=39 committed=40 count=40 seconds=1.514 rate_per_min=39.38
+2026-12-14T19:47:44.186562+00:00 PROCESSED id=102030018 grade=lead format=не указано offset=40 committed=41 count=41 seconds=1.512 rate_per_min=39.39
+2026-12-14T19:47:45.695820+00:00 PROCESSED id=98683057 grade=unknown format=гибрид offset=41 committed=42 count=42 seconds=1.509 rate_per_min=39.40
+2026-12-14T19:47:47.202136+00:00 PROCESSED id=98673132 grade=senior format=удалённо offset=42 committed=43 count=43 seconds=1.506 rate_per_min=39.41
+2026-12-14T19:47:48.708668+00:00 PROCESSED id=97675912 grade=middle format=удалённо offset=43 committed=44 count=44 seconds=1.506 rate_per_min=39.42
+2026-12-14T19:47:50.219078+00:00 PROCESSED id=85862960 grade=junior format=офис offset=44 committed=45 count=45 seconds=1.510 rate_per_min=39.42
+2026-12-14T19:47:51.732186+00:00 PROCESSED id=82863865 grade=lead format=гибрид offset=45 committed=46 count=46 seconds=1.513 rate_per_min=39.43
+2026-12-14T19:47:53.239789+00:00 PROCESSED id=107269800 grade=junior format=удалённо offset=46 committed=47 count=47 seconds=1.507 rate_per_min=39.44
+2026-12-14T19:47:54.746680+00:00 PROCESSED id=107269489 grade=lead format=удалённо offset=47 committed=48 count=48 seconds=1.507 rate_per_min=39.45
+2026-12-14T19:47:56.253438+00:00 PROCESSED id=107269422 grade=lead format=удалённо offset=48 committed=49 count=49 seconds=1.506 rate_per_min=39.45
+2026-12-14T19:47:57.760397+00:00 PROCESSED id=107269378 grade=lead format=удалённо offset=49 committed=50 count=50 seconds=1.507 rate_per_min=39.46
+2026-12-14T19:47:59.276759+00:00 PROCESSED id=107263542 grade=middle format=не указано offset=50 committed=51 count=51 seconds=1.516 rate_per_min=39.46
+2026-12-14T19:48:00.803096+00:00 PROCESSED id=107262505 grade=middle format=гибрид offset=51 committed=52 count=52 seconds=1.526 rate_per_min=39.46
+2026-12-14T19:48:02.325889+00:00 PROCESSED id=107262209 grade=middle format=гибрид offset=52 committed=53 count=53 seconds=1.522 rate_per_min=39.46
+2026-12-14T19:48:03.847838+00:00 PROCESSED id=107256703 grade=middle format=не указано offset=53 committed=54 count=54 seconds=1.522 rate_per_min=39.46
+2026-12-14T19:48:05.358566+00:00 PROCESSED id=107246452 grade=middle format=не указано offset=54 committed=55 count=55 seconds=1.510 rate_per_min=39.46
+2026-12-14T19:48:06.869738+00:00 PROCESSED id=107224422 grade=senior format=удалённо offset=55 committed=56 count=56 seconds=1.511 rate_per_min=39.47
+2026-12-14T19:48:11.109059+00:00 PROCESSED id=107222006 grade=middle format=гибрид offset=56 committed=57 count=57 seconds=1.532 rate_per_min=39.46
+2026-12-14T19:48:12.631737+00:00 PROCESSED id=107212931 grade=unknown format=удалённо offset=57 committed=58 count=58 seconds=1.522 rate_per_min=39.46
+2026-12-14T19:48:14.157568+00:00 PROCESSED id=107037691 grade=middle format=гибрид offset=58 committed=59 count=59 seconds=1.525 rate_per_min=39.46
+2026-12-14T19:48:15.681520+00:00 PROCESSED id=106932464 grade=unknown format=удалённо offset=59 committed=60 count=60 seconds=1.523 rate_per_min=39.46
+2026-12-14T19:48:17.205435+00:00 PROCESSED id=106787465 grade=unknown format=не указано offset=60 committed=61 count=61 seconds=1.523 rate_per_min=39.46
+2026-12-14T19:48:18.719349+00:00 PROCESSED id=106757423 grade=senior format=гибрид offset=61 committed=62 count=62 seconds=1.513 rate_per_min=39.46
+2026-12-14T19:48:20.228445+00:00 PROCESSED id=106740488 grade=senior format=гибрид offset=62 committed=63 count=63 seconds=1.509 rate_per_min=39.46
+2026-12-14T19:48:21.783912+00:00 PROCESSED id=106527700 grade=unknown format=офис offset=63 committed=64 count=64 seconds=1.555 rate_per_min=39.45
+2026-12-14T19:48:23.350577+00:00 PROCESSED id=106522479 grade=middle format=офис offset=64 committed=65 count=65 seconds=1.566 rate_per_min=39.43
+2026-12-14T19:48:24.882608+00:00 PROCESSED id=106520801 grade=unknown format=не указано offset=65 committed=66 count=66 seconds=1.531 rate_per_min=39.43
+2026-12-14T19:48:26.397035+00:00 PROCESSED id=106493151 grade=unknown format=удалённо offset=66 committed=67 count=67 seconds=1.513 rate_per_min=39.43
+2026-12-14T19:48:27.921644+00:00 PROCESSED id=106343995 grade=unknown format=гибрид offset=67 committed=68 count=68 seconds=1.524 rate_per_min=39.43
+2026-12-14T19:48:29.447514+00:00 PROCESSED id=106253706 grade=senior format=офис offset=68 committed=69 count=69 seconds=1.525 rate_per_min=39.43
+2026-12-14T19:48:30.973684+00:00 PROCESSED id=106049064 grade=senior format=удалённо offset=69 committed=70 count=70 seconds=1.526 rate_per_min=39.42
+2026-12-14T19:48:32.549389+00:00 PROCESSED id=105874177 grade=unknown format=удалённо offset=70 committed=71 count=71 seconds=1.573 rate_per_min=39.41
+2026-12-14T19:48:34.066029+00:00 PROCESSED id=105829113 grade=middle format=не указано offset=71 committed=72 count=72 seconds=1.513 rate_per_min=39.41
+2026-12-14T19:48:35.583397+00:00 PROCESSED id=105822934 grade=junior format=офис offset=72 committed=73 count=73 seconds=1.517 rate_per_min=39.41
+2026-12-14T19:48:37.102912+00:00 PROCESSED id=105488424 grade=middle format=удалённо offset=73 committed=74 count=74 seconds=1.519 rate_per_min=39.41
+2026-12-14T19:48:38.620517+00:00 PROCESSED id=103898422 grade=lead format=офис offset=74 committed=75 count=75 seconds=1.517 rate_per_min=39.41

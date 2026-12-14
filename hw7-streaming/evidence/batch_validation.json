@@ -1,0 +1,14 @@
+{
+  "silver_rows": 6100,
+  "matched_descriptions": 6100,
+  "missing_descriptions": 0,
+  "conflicting_descriptions": 0,
+  "duplicate_descriptions_removed": 1634,
+  "unique_descriptions": 4466,
+  "selected_rows": 150,
+  "unique_selected_ids": 150,
+  "unique_selected_descriptions": 150,
+  "newest_date": "2024-09-14",
+  "oldest_date": "2024-09-12",
+  "sorted_correctly": true
+}

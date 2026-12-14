@@ -1,0 +1,23 @@
+{
+  "silver_rows": 6100,
+  "matched_descriptions": 6100,
+  "missing_descriptions": 0,
+  "conflicting_descriptions": 0,
+  "duplicate_descriptions_removed": 1634,
+  "unique_descriptions": 4466,
+  "selected_rows": 150,
+  "unique_selected_ids": 150,
+  "unique_selected_descriptions": 150,
+  "newest_date": "2024-09-14",
+  "oldest_date": "2024-09-12",
+  "sorted_correctly": true
+}
+
+First five vacancies:
+2024-09-14 107278582 Java разработчик/Java Developer (ученик)
+2024-09-14 107158726 Программист java backend
+2024-09-14 107155256 Senior Java Backend Разработчик (Fintech)
+2024-09-14 107149316 Senior Java developer (Личный кабинет b2b)
+2024-09-14 107136034 Middle Java разработчик/Middle Java developer
+
+BATCH VALIDATION: PASSED

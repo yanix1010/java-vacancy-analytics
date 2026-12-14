@@ -1,0 +1,27 @@
+{
+  "sent": 150,
+  "iceberg_rows": 150,
+  "unique_ids": 150,
+  "duplicates": 0,
+  "missing": 0,
+  "unexpected": 0,
+  "grade_distribution": {
+    "lead": 24,
+    "senior": 31,
+    "unknown": 59,
+    "junior": 13,
+    "middle": 23
+  },
+  "work_format_distribution": {
+    "не указано": 24,
+    "удалённо": 66,
+    "офис": 16,
+    "гибрид": 44
+  }
+}
+
+Table: ('gold', 'vacancy_answers')
+Metadata: s3://hh-lake/hw6-main/warehouse/gold/vacancy_answers/metadata/00150-ba00acc1-c7e9-4c26-8867-379ada4a646d.metadata.json
+Snapshot: 1774323931138358839
+Export: answers.csv
+DATA INTEGRITY: PASSED

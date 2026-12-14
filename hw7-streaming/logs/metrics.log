@@ -1,0 +1,23 @@
+{
+  "total_processed": 150,
+  "processed_before_stop": 75,
+  "processed_after_restart": 75,
+  "last_offset_before_stop": 74,
+  "first_offset_after_restart": 75,
+  "last_offset": 149,
+  "offset_sequence_correct": true,
+  "artificial_delay_seconds": 1.5,
+  "active_processing_seconds": 229.22,
+  "mean_seconds_per_vacancy": 1.528,
+  "mean_vacancies_per_minute": 39.26,
+  "rate_before_stop": 39.41,
+  "rate_after_restart": 38.99,
+  "downtime_seconds": 284.0,
+  "downtime_minutes": 4.73,
+  "lag_samples": 108,
+  "maximum_observed_lag": 147,
+  "lag_after_stop": 75,
+  "final_lag": 0
+}
+
+METRICS VALIDATION: PASSED

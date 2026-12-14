@@ -1,0 +1,488 @@
+2026-12-14T19:46:16Z
+
+Error: Consumer group 'hw7-decision' does not exist.
+2026-12-14T19:46:22Z
+
+Error: Consumer group 'hw7-decision' does not exist.
+2026-12-14T19:46:32Z
+
+Error: Consumer group 'hw7-decision' does not exist.
+2026-12-14T19:46:39Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          3               150             147             rdkafka-66551d07-a0bc-43eb-9e28-e8b445c54bdb /172.24.0.1     rdkafka
+2026-12-14T19:46:46Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          7               150             143             rdkafka-66551d07-a0bc-43eb-9e28-e8b445c54bdb /172.24.0.1     rdkafka
+2026-12-14T19:46:54Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          13              150             137             rdkafka-66551d07-a0bc-43eb-9e28-e8b445c54bdb /172.24.0.1     rdkafka
+2026-12-14T19:47:01Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          18              150             132             rdkafka-66551d07-a0bc-43eb-9e28-e8b445c54bdb /172.24.0.1     rdkafka
+2026-12-14T19:47:12Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          23              150             127             rdkafka-66551d07-a0bc-43eb-9e28-e8b445c54bdb /172.24.0.1     rdkafka
+2026-12-14T19:47:20Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          27              150             123             rdkafka-66551d07-a0bc-43eb-9e28-e8b445c54bdb /172.24.0.1     rdkafka
+2026-12-14T19:47:27Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          32              150             118             rdkafka-66551d07-a0bc-43eb-9e28-e8b445c54bdb /172.24.0.1     rdkafka
+2026-12-14T19:47:33Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          36              150             114             rdkafka-66551d07-a0bc-43eb-9e28-e8b445c54bdb /172.24.0.1     rdkafka
+2026-12-14T19:47:43Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          41              150             109             rdkafka-66551d07-a0bc-43eb-9e28-e8b445c54bdb /172.24.0.1     rdkafka
+2026-12-14T19:47:50Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          46              150             104             rdkafka-66551d07-a0bc-43eb-9e28-e8b445c54bdb /172.24.0.1     rdkafka
+2026-12-14T19:47:58Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          50              150             100             rdkafka-66551d07-a0bc-43eb-9e28-e8b445c54bdb /172.24.0.1     rdkafka
+2026-12-14T19:48:04Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          55              150             95              rdkafka-66551d07-a0bc-43eb-9e28-e8b445c54bdb /172.24.0.1     rdkafka
+2026-12-14T19:48:14Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          60              150             90              rdkafka-66551d07-a0bc-43eb-9e28-e8b445c54bdb /172.24.0.1     rdkafka
+2026-12-14T19:48:22Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          66              150             84              rdkafka-66551d07-a0bc-43eb-9e28-e8b445c54bdb /172.24.0.1     rdkafka
+2026-12-14T19:48:31Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          71              150             79              rdkafka-66551d07-a0bc-43eb-9e28-e8b445c54bdb /172.24.0.1     rdkafka
+2026-12-14T19:48:39Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          75              150             75              rdkafka-66551d07-a0bc-43eb-9e28-e8b445c54bdb /172.24.0.1     rdkafka
+2026-12-14T19:48:50Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          75              150             75              rdkafka-66551d07-a0bc-43eb-9e28-e8b445c54bdb /172.24.0.1     rdkafka
+2026-12-14T19:48:58Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          75              150             75              rdkafka-66551d07-a0bc-43eb-9e28-e8b445c54bdb /172.24.0.1     rdkafka
+2026-12-14T19:49:07Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          75              150             75              rdkafka-66551d07-a0bc-43eb-9e28-e8b445c54bdb /172.24.0.1     rdkafka
+2026-12-14T19:49:17Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          75              150             75              rdkafka-66551d07-a0bc-43eb-9e28-e8b445c54bdb /172.24.0.1     rdkafka
+2026-12-14T19:49:25Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          75              150             75              rdkafka-66551d07-a0bc-43eb-9e28-e8b445c54bdb /172.24.0.1     rdkafka
+2026-12-14T19:49:33Z
+
+Consumer group 'hw7-decision' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+hw7-decision    vacancies       0          75              150             75              -               -               -
+2026-12-14T19:49:42Z
+
+Consumer group 'hw7-decision' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+hw7-decision    vacancies       0          75              150             75              -               -               -
+2026-12-14T19:49:55Z
+
+Consumer group 'hw7-decision' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+hw7-decision    vacancies       0          75              150             75              -               -               -
+2026-12-14T19:50:04Z
+
+Consumer group 'hw7-decision' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+hw7-decision    vacancies       0          75              150             75              -               -               -
+2026-12-14T19:50:13Z
+
+Consumer group 'hw7-decision' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+hw7-decision    vacancies       0          75              150             75              -               -               -
+2026-12-14T19:50:24Z
+
+Consumer group 'hw7-decision' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+hw7-decision    vacancies       0          75              150             75              -               -               -
+2026-12-14T19:50:33Z
+
+Consumer group 'hw7-decision' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+hw7-decision    vacancies       0          75              150             75              -               -               -
+2026-12-14T19:50:41Z
+
+Consumer group 'hw7-decision' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+hw7-decision    vacancies       0          75              150             75              -               -               -
+2026-12-14T19:50:50Z
+
+Consumer group 'hw7-decision' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+hw7-decision    vacancies       0          75              150             75              -               -               -
+2026-12-14T19:51:04Z
+
+Consumer group 'hw7-decision' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+hw7-decision    vacancies       0          75              150             75              -               -               -
+2026-12-14T19:51:12Z
+
+Consumer group 'hw7-decision' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+hw7-decision    vacancies       0          75              150             75              -               -               -
+2026-12-14T19:51:21Z
+
+Consumer group 'hw7-decision' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+hw7-decision    vacancies       0          75              150             75              -               -               -
+2026-12-14T19:51:32Z
+
+Consumer group 'hw7-decision' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+hw7-decision    vacancies       0          75              150             75              -               -               -
+2026-12-14T19:51:40Z
+
+Consumer group 'hw7-decision' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+hw7-decision    vacancies       0          75              150             75              -               -               -
+2026-12-14T19:51:49Z
+
+Consumer group 'hw7-decision' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+hw7-decision    vacancies       0          75              150             75              -               -               -
+2026-12-14T19:52:00Z
+
+Consumer group 'hw7-decision' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+hw7-decision    vacancies       0          75              150             75              -               -               -
+2026-12-14T19:52:10Z
+
+Consumer group 'hw7-decision' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+hw7-decision    vacancies       0          75              150             75              -               -               -
+2026-12-14T19:52:20Z
+
+Consumer group 'hw7-decision' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+hw7-decision    vacancies       0          75              150             75              -               -               -
+2026-12-14T19:52:29Z
+
+Consumer group 'hw7-decision' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+hw7-decision    vacancies       0          75              150             75              -               -               -
+2026-12-14T19:52:40Z
+
+Consumer group 'hw7-decision' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+hw7-decision    vacancies       0          75              150             75              -               -               -
+2026-12-14T19:52:49Z
+
+Consumer group 'hw7-decision' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+hw7-decision    vacancies       0          75              150             75              -               -               -
+2026-12-14T19:53:00Z
+
+Consumer group 'hw7-decision' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+hw7-decision    vacancies       0          75              150             75              -               -               -
+2026-12-14T19:53:12Z
+
+Consumer group 'hw7-decision' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+hw7-decision    vacancies       0          75              150             75              -               -               -
+2026-12-14T19:53:21Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          76              150             74              rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T19:53:30Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          82              150             68              rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T19:53:40Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          89              150             61              rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T19:53:54Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          95              150             55              rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T19:54:04Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          102             150             48              rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T19:54:16Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          107             150             43              rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T19:54:24Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          114             150             36              rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T19:54:34Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          119             150             31              rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T19:54:45Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          125             150             25              rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T19:54:54Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          131             150             19              rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T19:55:03Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          137             150             13              rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T19:55:12Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          143             150             7               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T19:55:23Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          148             150             2               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T19:55:32Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T19:55:40Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T19:55:51Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T19:56:00Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T19:56:10Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T19:56:22Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T19:56:30Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T19:56:39Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T19:56:47Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T19:56:58Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T19:57:06Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T19:57:14Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T19:57:27Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T19:57:36Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T19:57:44Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T19:57:53Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T19:58:05Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T19:58:13Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T19:58:22Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T19:58:33Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T19:58:41Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T19:58:51Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T19:59:00Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T19:59:13Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T19:59:21Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T19:59:29Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T19:59:41Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T19:59:49Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T19:59:58Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T20:00:07Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T20:00:17Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T20:00:26Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T20:00:34Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T20:00:45Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T20:00:53Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T20:01:02Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T20:01:10Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T20:01:22Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T20:01:32Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T20:01:40Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T20:01:51Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T20:02:01Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T20:02:10Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T20:02:23Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T20:02:33Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T20:02:42Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T20:02:50Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T20:03:03Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T20:03:11Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T20:03:20Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T20:03:31Z
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-94c55602-cade-4261-abf3-585a898ef924 /172.24.0.1     rdkafka
+2026-12-14T20:03:40Z

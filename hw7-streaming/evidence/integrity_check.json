@@ -1,0 +1,21 @@
+{
+  "sent": 150,
+  "iceberg_rows": 150,
+  "unique_ids": 150,
+  "duplicates": 0,
+  "missing": 0,
+  "unexpected": 0,
+  "grade_distribution": {
+    "lead": 24,
+    "senior": 31,
+    "unknown": 59,
+    "junior": 13,
+    "middle": 23
+  },
+  "work_format_distribution": {
+    "не указано": 24,
+    "удалённо": 66,
+    "офис": 16,
+    "гибрид": 44
+  }
+}
